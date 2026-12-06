@@ -1,0 +1,15 @@
+# Ignore everything in images/ EXCEPT the optimized images/web/ folder
+images/*
+!images/web/
+!images/web/**
+
+# Ignore local scratch, backup HTML, and feature lab mockup
+lab-mockup.html
+jfox_ink_custom_art_vinyl_3d_print_web_shop_rupert_id.html
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.exe
+*.stl
+*.obj

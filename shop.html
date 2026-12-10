@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JFox Ink | Silhouette Cameo 4 SVG Cut Packs</title>
+  <style>
+    :root { --bg:#0d0f12; --card:#161a20; --text:#f3f4f6; --muted:#9ca3af; --accent:#f97316; --border:#262c36; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--text); font-family: system-ui, -apple-system, sans-serif; line-height: 1.5; padding: 2rem 1rem; }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+    header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 1.5rem; margin-bottom: 2rem; }
+    h1 { font-size: 1.75rem; letter-spacing: -0.02em; }
+    h1 span { color: var(--accent); }
+    .sub { color: var(--muted); font-size: 0.95rem; margin-top: 0.25rem; }
+    .nav-link { color: var(--text); text-decoration: none; border: 1px solid var(--border); padding: 0.5rem 1rem; border-radius: 8px; font-size: 0.9rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+    .card img { width: 100%; aspect-ratio: 5 / 2; object-fit: cover; background: #fff; border-bottom: 1px solid var(--border); }
+    .body { padding: 1.25rem; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; }
+    .meta { color: var(--muted); font-size: 0.82rem; }
+    .title { font-size: 1.15rem; font-weight: 700; margin: 0.25rem 0; }
+    .btn { display: block; text-align: center; background: var(--accent); color: #0d0f12; font-weight: 700; text-decoration: none; padding: 0.75rem 1rem; border-radius: 8px; transition: opacity 0.15s; }
+    .btn:hover { opacity: 0.9; }
+    footer { margin-top: 3rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>JFOX<span>.INK</span> CUT VAULT</h1>
+        <p class="sub">Clean binary black-and-white SVG cut bundles engineered for Silhouette Cameo 4 &amp; Cricut.</p>
+      </div>
+      <a class="nav-link" href="index.html">Back to JFox Ink</a>
+    </header>
+    <main id="grid" class="grid"></main>
+    <footer>JFox Ink Studio &bull; Rupert, ID &bull; Custom Vinyl &amp; Vector Cut Files &bull; 208-808-7287</footer>
+  </div>
+  <script>
+    fetch('assets/forge/catalog.json?v=' + Date.now())
+      .then(r => r.json())
+      .then(items => {
+        const grid = document.getElementById('grid');
+        grid.innerHTML = items.map(item => `
+          <article class="card">
+            <img src="${item.preview}" alt="${item.title}" loading="lazy" />
+            <div class="body">
+              <div>
+                <div class="meta">Dropped ${item.created} &bull; ${item.count} Clean SVGs</div>
+                <h2 class="title">${item.title}</h2>
+              </div>
+              <a class="btn" href="${item.checkout_url}" target="_blank" rel="noopener">Get Instant Cut Pack</a>
+            </div>
+          </article>
+        `).join('');
+      });
+  </script>
+</body>
+</html>

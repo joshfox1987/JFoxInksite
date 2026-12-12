@@ -137,7 +137,7 @@
       animation-play-state: paused;
     }
     @keyframes neonMarquee {
-      0%   { transform: translateX(0); }
+      0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
     }
 
@@ -163,9 +163,9 @@
       box-shadow: 6px 6px 0px #121212, -3px 0 0 #00E5FF, 3px 0 0 #FF1E8A;
     }
     @keyframes btnRgbFlash {
-      0%   { box-shadow: 4px 4px 0 #121212; }
-      33%  { box-shadow: 7px 5px 0 #121212, -5px 2px 0 #00E5FF, 5px -2px 0 #FF1E8A; }
-      66%  { box-shadow: 5px 7px 0 #121212, 5px -1px 0 #F5E614, -5px 1px 0 #00E5FF; }
+      0% { box-shadow: 4px 4px 0 #121212; }
+      33% { box-shadow: 7px 5px 0 #121212, -5px 2px 0 #00E5FF, 5px -2px 0 #FF1E8A; }
+      66% { box-shadow: 5px 7px 0 #121212, 5px -1px 0 #F5E614, -5px 1px 0 #00E5FF; }
       100% { box-shadow: 6px 6px 0 #121212, -3px 0 0 #00E5FF, 3px 0 0 #FF1E8A; }
     }
 
@@ -178,11 +178,11 @@
       animation: cyberGlitchJitter 0.34s steps(2, end);
     }
     @keyframes cyberGlitchJitter {
-      0%   { transform: translate(0, 0); filter: drop-shadow(0 0 0 transparent); }
-      20%  { transform: translate(-3px, 1px) skewX(-4deg); filter: drop-shadow(5px 0 0 #FF1E8A) drop-shadow(-5px 0 0 #00E5FF); }
-      40%  { transform: translate(3px, -1px) skewX(3deg);  filter: drop-shadow(-6px 0 0 #00E5FF) drop-shadow(6px 0 0 #FF1E8A); }
-      60%  { transform: translate(-2px, 1px) skewX(-2deg); filter: drop-shadow(4px 0 0 #F5E614) drop-shadow(-4px 0 0 #FF1E8A); }
-      80%  { transform: translate(2px, 0) skewX(1deg);     filter: drop-shadow(-3px 0 0 #00E5FF) drop-shadow(3px 0 0 #FF1E8A); }
+      0% { transform: translate(0, 0); filter: drop-shadow(0 0 0 transparent); }
+      20% { transform: translate(-3px, 1px) skewX(-4deg); filter: drop-shadow(5px 0 0 #FF1E8A) drop-shadow(-5px 0 0 #00E5FF); }
+      40% { transform: translate(3px, -1px) skewX(3deg); filter: drop-shadow(-6px 0 0 #00E5FF) drop-shadow(6px 0 0 #FF1E8A); }
+      60% { transform: translate(-2px, 1px) skewX(-2deg); filter: drop-shadow(4px 0 0 #F5E614) drop-shadow(-4px 0 0 #FF1E8A); }
+      80% { transform: translate(2px, 0) skewX(1deg); filter: drop-shadow(-3px 0 0 #00E5FF) drop-shadow(3px 0 0 #FF1E8A); }
       100% { transform: translate(0, 0); filter: drop-shadow(0 0 0 transparent); }
     }
     .ink-btn:active {
@@ -250,8 +250,8 @@
           rgba(158, 255, 0, 0.14) 54px
         );
     }
-    .depth-low  { transform: translateZ(14px); }
-    .depth-mid  { transform: translateZ(26px); }
+    .depth-low { transform: translateZ(14px); }
+    .depth-mid { transform: translateZ(26px); }
     .depth-high { transform: translateZ(40px); }
 
     @media (hover: none) {
@@ -261,7 +261,7 @@
       }
     }
     @keyframes ambientOilSlick {
-      0%   { filter: hue-rotate(0deg); }
+      0% { filter: hue-rotate(0deg); }
       100% { filter: hue-rotate(75deg); }
     }
 
@@ -400,9 +400,9 @@
             <span id="header-amp-led" class="w-2.5 h-2.5 rounded-full bg-magenta border border-paper/50"></span>
             <span class="mini-eq" aria-hidden="true">
               <span class="mini-eq-bar bg-magenta" id="header-eq-0"></span>
-              <span class="mini-eq-bar bg-acid"    id="header-eq-1"></span>
-              <span class="mini-eq-bar bg-cyan"    id="header-eq-2"></span>
-              <span class="mini-eq-bar bg-lime"    id="header-eq-3"></span>
+              <span class="mini-eq-bar bg-acid" id="header-eq-1"></span>
+              <span class="mini-eq-bar bg-cyan" id="header-eq-2"></span>
+              <span class="mini-eq-bar bg-lime" id="header-eq-3"></span>
               <span class="mini-eq-bar bg-magenta" id="header-eq-4"></span>
             </span>
             <span class="hidden xs:inline">Amp Studio</span>
@@ -441,12 +441,12 @@
         4. About Fox &amp; Rupert Studio
       </button>
       <a href="shop.html" class="nav-pill block w-full text-left px-4 py-3 rounded-xl font-bold uppercase text-sm border-2 border-ink bg-cyan text-ink">
-5. SVG Cut Vault (Instant Downloads)
+        5. SVG Cut Vault (Instant Downloads)
       </a>
     </div>
 
     <!-- =================================================================== -->
-    <!-- COLLAPSIBLE TOP-BAR MINI SOUND STUDIO DRAWER                        -->
+    <!-- COLLAPSIBLE TOP-BAR MINI SOUND STUDIO DRAWER -->
     <!-- =================================================================== -->
     <div id="amp-studio-drawer" class="hidden bg-backstage text-paper border-t-4 border-ink shadow-ink-lg max-h-[82vh] overflow-y-auto">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 space-y-4">
@@ -705,12 +705,12 @@
   </header>
 
   <!-- ===================================================================== -->
-  <!-- MAIN DYNAMIC PAGE CONTAINER (CLIENT-SIDE ROUTED MULTI-PAGE VIEWS)     -->
+  <!-- MAIN DYNAMIC PAGE CONTAINER (CLIENT-SIDE ROUTED MULTI-PAGE VIEWS) -->
   <!-- ===================================================================== -->
   <main id="app-content" class="flex-grow">
 
     <!-- =================================================================== -->
-    <!-- VIEW 1: HOME / SHOP FLOOR                                           -->
+    <!-- VIEW 1: HOME / SHOP FLOOR -->
     <!-- =================================================================== -->
     <section id="view-home" class="page-view">
       
@@ -873,7 +873,7 @@
         </div>
       </div>
 
-      <!-- QUICK-ACCESS SERVICE BAYS (ALL 8 DISCIPLINES) -->
+      <!-- QUICK-ACCESS SERVICE BAYS (ALL 10 DISCIPLINES) -->
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
         <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
           <div>
@@ -1052,7 +1052,7 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- VIEW 2: GALLERIES (FILTERABLE MULTI-CATEGORY PORTFOLIO)             -->
+    <!-- VIEW 2: GALLERIES (FILTERABLE MULTI-CATEGORY PORTFOLIO) -->
     <!-- =================================================================== -->
     <section id="view-galleries" class="page-view hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -1096,7 +1096,7 @@
       </div>
     </section>
 
-    <!-- VIEW 3: CUSTOM QUOTE & PROJECT ESTIMATOR                            -->
+    <!-- VIEW 3: CUSTOM QUOTE & PROJECT ESTIMATOR -->
     <!-- =================================================================== -->
     <section id="view-quote" class="page-view hidden">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -1263,7 +1263,7 @@
     </section>
 
     <!-- =================================================================== -->
-    <!-- VIEW 5: ABOUT FOX & THE RUPERT STUDIO                               -->
+    <!-- VIEW 5: ABOUT FOX & THE RUPERT STUDIO -->
     <!-- =================================================================== -->
     <section id="view-about" class="page-view hidden">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
@@ -1295,6 +1295,15 @@
 
           <!-- Studio Badge / Credentials Illustration -->
           <div class="lg:col-span-5 space-y-5">
+            <!-- Fox Family Portrait Card -->
+            <div class="rounded-2xl overflow-hidden border-4 border-ink shadow-ink bg-zinc-900 relative group">
+              <img src="images/web/foxfamily.jpg" alt="The Fox Family — Josh Fox & Crew in Rupert, Idaho" class="w-full h-64 sm:h-72 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <div class="bg-ink text-paper px-4 py-2 border-t-3 border-ink flex items-center justify-between">
+                <span class="font-marker text-acid text-sm tracking-wide">THE FOX FAMILY</span>
+                <span class="font-mono text-[10px] text-cyan uppercase font-bold">RUPERT, IDAHO • FAMILY BUILT</span>
+              </div>
+            </div>
+
             <div class="grid grid-cols-2 gap-3">
               <div class="rounded-2xl overflow-hidden border-4 border-ink shadow-ink bg-zinc-900 aspect-[4/3]">
                 <img src="images/web/fineart-foxes-painting.jpg" alt="Original Foxes Painting by Josh Fox" class="w-full h-full object-cover" />
@@ -1385,7 +1394,7 @@
   </main>
 
   <!-- ===================================================================== -->
-  <!-- FOOTER                                                                -->
+  <!-- FOOTER -->
   <!-- ===================================================================== -->
   <footer class="bg-ink text-paper border-t-4 border-ink mt-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -1435,7 +1444,7 @@
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 1: PORTFOLIO ITEM INSPECTION MODAL                              -->
+  <!-- MODAL 1: PORTFOLIO ITEM INSPECTION MODAL -->
   <!-- ===================================================================== -->
   <div id="item-inspect-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-xs">
     <div class="bg-paper border-4 border-ink rounded-3xl max-w-2xl w-full shadow-ink-lg overflow-hidden animate-[posterSlap_0.2s_ease]">
@@ -1479,7 +1488,7 @@
   </div>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 4: FULL-SCREEN INTERACTIVE ZOOM & PAN IMAGE LIGHTBOX            -->
+  <!-- MODAL 4: FULL-SCREEN INTERACTIVE ZOOM & PAN IMAGE LIGHTBOX -->
   <!-- ===================================================================== -->
   <div id="image-zoom-lightbox" class="fixed inset-0 z-[60] hidden flex-col bg-black/95 select-none">
     <!-- Top Controls HUD -->
@@ -1514,7 +1523,7 @@
   </div>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 2: INSTANT "START A CUSTOM PROJECT" DRAWER / MODAL              -->
+  <!-- MODAL 2: INSTANT "START A CUSTOM PROJECT" DRAWER / MODAL -->
   <!-- ===================================================================== -->
   <div id="quick-quote-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-xs">
     <div class="bg-paper border-4 border-ink rounded-3xl max-w-xl w-full shadow-ink-lg overflow-hidden animate-[posterSlap_0.2s_ease]">
@@ -1562,7 +1571,7 @@
   </div>
 
   <!-- ===================================================================== -->
-  <!-- MODAL 3: INQUIRY CONFIRMATION / COPY-TO-CLIPBOARD DISPATCH BOX        -->
+  <!-- MODAL 3: INQUIRY CONFIRMATION / COPY-TO-CLIPBOARD DISPATCH BOX -->
   <!-- ===================================================================== -->
   <div id="dispatch-confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80">
     <div class="bg-paper border-4 border-ink rounded-3xl max-w-lg w-full shadow-ink-lg overflow-hidden">
@@ -1592,7 +1601,7 @@
   <!-- ===================================================================== -->
   <script>
     // =========================================================================
-    // 1. MASTER PORTFOLIO DATA (ALL 8 DISCIPLINES + CUSTOM VECTOR ARTWORK)
+    // 1. MASTER PORTFOLIO DATA (ALL 10 DISCIPLINES + CUSTOM VECTOR ARTWORK)
     // =========================================================================
     const GALLERY_CATEGORIES = [
       { id: 'all', label: 'All 10 Shop Bays' },
@@ -2339,7 +2348,7 @@
         ]
       },
 
-      // === BAY 8: BOOK TYPESETTING & ORIGINAL FICTION ===
+      // === BAY 10: BOOK TYPESETTING & ORIGINAL FICTION ===
       {
         id: 'zech-and-jett-universe',
         category: 'books',
@@ -2646,7 +2655,7 @@
         if (item.images.length > 1) {
           thumbsEl.classList.remove('hidden');
           thumbsEl.innerHTML = item.images.map((img, idx) => `
-            <button type="button" onclick="setModalMainImage('${img.src}', '${img.alt.replace(/'/g, "\\'")}', ${idx})" class="w-16 h-16 rounded-xl overflow-hidden border-2 cursor-pointer transition-all ${idx === 0 ? 'ring-3 ring-magenta border-magenta' : 'border-ink opacity-75 hover:opacity-100'}">
+            <button type="button" onclick="setModalMainImage('${img.src}', '${img.alt.replace(/'/g, "\'")}', ${idx})" class="w-16 h-16 rounded-xl overflow-hidden border-2 cursor-pointer transition-all ${idx === 0 ? 'ring-3 ring-magenta border-magenta' : 'border-ink opacity-75 hover:opacity-100'}">
               <img src="${img.src}" alt="${img.alt}" class="w-full h-full object-cover" />
             </button>
           `).join('');
@@ -2762,7 +2771,8 @@
         `Fulfillment: ${delivery}`,
         `Estimator Ballpark: ${ballpark}`,
         `Project Notes: ${notes}`
-      ].join('\n');
+      ].join('
+');
 
       showDispatchSummary(summary, `JFox Ink Quote Request — ${name}`);
     }
@@ -2780,7 +2790,8 @@
         `Client: ${name} (${contact})`,
         `Details: ${details}`,
         `Sent via jfox.ink`
-      ].join('\n');
+      ].join('
+');
 
       closeQuoteModal();
       showDispatchSummary(summary, `JFox Ink Project: ${subject} (${name})`);
@@ -2847,9 +2858,9 @@
         leadWave: 'sawtooth',
         riff: [82.41, 82.41, 0, 82.41, 98.00, 98.00, 0, 110.00, 110.00, 0, 110.00, 98.00, 130.81, 130.81, 123.47, 98.00],
         lead: [329.63, 0, 392.00, 0, 440.00, 0, 392.00, 440.00, 493.88, 0, 440.00, 392.00, 523.25, 0, 493.88, 392.00],
-        kick:  [1,0,0,0, 1,0,1,0, 1,0,0,0, 1,0,1,0],
+        kick: [1,0,0,0, 1,0,1,0, 1,0,0,0, 1,0,1,0],
         snare: [0,0,1,0, 0,0,1,0, 0,0,1,0, 0,0,1,1],
-        hat:   [1,1,1,1, 1,1,1,1, 1,1,1,1, 1,1,1,1]
+        hat: [1,1,1,1, 1,1,1,1, 1,1,1,1, 1,1,1,1]
       },
       metal: {
         name: 'DROP-D METAL',
@@ -2859,9 +2870,9 @@
         leadWave: 'sawtooth',
         riff: [73.42, 73.42, 73.42, 0, 87.31, 0, 98.00, 0, 73.42, 73.42, 73.42, 0, 77.78, 77.78, 87.31, 73.42],
         lead: [293.66, 0, 349.23, 392.00, 0, 349.23, 440.00, 0, 293.66, 0, 311.13, 349.23, 440.00, 392.00, 349.23, 293.66],
-        kick:  [1,1,0,0, 1,1,0,0, 1,1,0,1, 1,0,1,0],
+        kick: [1,1,0,0, 1,1,0,0, 1,1,0,1, 1,0,1,0],
         snare: [0,0,0,0, 1,0,0,0, 0,0,0,0, 1,0,0,1],
-        hat:   [1,0,1,0, 1,0,1,0, 1,0,1,0, 1,0,1,1]
+        hat: [1,0,1,0, 1,0,1,0, 1,0,1,0, 1,0,1,1]
       },
       grunge: {
         name: '90S GRUNGE',
@@ -2871,9 +2882,9 @@
         leadWave: 'triangle',
         riff: [92.50, 0, 92.50, 0, 110.00, 0, 110.00, 92.50, 146.83, 0, 146.83, 0, 164.81, 0, 146.83, 110.00],
         lead: [369.99, 0, 0, 440.00, 0, 493.88, 0, 440.00, 587.33, 0, 554.37, 0, 493.88, 0, 440.00, 0],
-        kick:  [1,0,0,1, 0,0,1,0, 1,0,0,1, 0,1,0,0],
+        kick: [1,0,0,1, 0,0,1,0, 1,0,0,1, 0,1,0,0],
         snare: [0,0,0,0, 1,0,0,0, 0,0,0,0, 1,0,0,0],
-        hat:   [1,0,1,0, 1,0,1,0, 1,0,1,0, 1,0,1,0]
+        hat: [1,0,1,0, 1,0,1,0, 1,0,1,0, 1,0,1,0]
       },
       thrash: {
         name: 'SKATE THRASH',
@@ -2883,9 +2894,9 @@
         leadWave: 'square',
         riff: [110.00, 110.00, 0, 110.00, 130.81, 130.81, 0, 130.81, 146.83, 146.83, 0, 146.83, 98.00, 98.00, 103.83, 98.00],
         lead: [440.00, 523.25, 0, 440.00, 523.25, 587.33, 0, 523.25, 659.25, 587.33, 523.25, 0, 587.33, 523.25, 493.88, 440.00],
-        kick:  [1,0,1,0, 1,0,1,0, 1,0,1,0, 1,1,0,1],
+        kick: [1,0,1,0, 1,0,1,0, 1,0,1,0, 1,1,0,1],
         snare: [0,1,0,1, 0,1,0,1, 0,1,0,1, 0,0,1,0],
-        hat:   [1,1,1,1, 1,1,1,1, 1,1,1,1, 1,1,1,1]
+        hat: [1,1,1,1, 1,1,1,1, 1,1,1,1, 1,1,1,1]
       },
       lofi: {
         name: 'LO-FI GROOVE',
@@ -2895,9 +2906,9 @@
         leadWave: 'sine',
         riff: [82.41, 0, 0, 82.41, 130.81, 0, 0, 130.81, 98.00, 0, 0, 98.00, 146.83, 0, 123.47, 0],
         lead: [329.63, 0, 392.00, 493.88, 0, 523.25, 493.88, 0, 392.00, 0, 440.00, 493.88, 0, 587.33, 493.88, 0],
-        kick:  [1,0,0,0, 0,0,1,0, 0,1,0,0, 0,0,1,0],
+        kick: [1,0,0,0, 0,0,1,0, 0,1,0,0, 0,0,1,0],
         snare: [0,0,0,0, 1,0,0,0, 0,0,0,0, 1,0,0,0],
-        hat:   [1,0,1,1, 1,0,1,0, 1,0,1,1, 1,0,1,0]
+        hat: [1,0,1,1, 1,0,1,0, 1,0,1,1, 1,0,1,0]
       },
       arcade: {
         name: '8-BIT ARCADE',
@@ -2907,17 +2918,17 @@
         leadWave: 'square',
         riff: [130.81, 0, 130.81, 146.83, 164.81, 0, 146.83, 130.81, 174.61, 0, 164.81, 146.83, 196.00, 0, 146.83, 123.47],
         lead: [523.25, 659.25, 783.99, 659.25, 587.33, 659.25, 523.25, 0, 698.46, 659.25, 587.33, 523.25, 783.99, 659.25, 587.33, 523.25],
-        kick:  [1,0,0,0, 1,0,0,0, 1,0,0,0, 1,0,1,0],
+        kick: [1,0,0,0, 1,0,0,0, 1,0,0,0, 1,0,1,0],
         snare: [0,0,1,0, 0,0,1,0, 0,0,1,0, 0,0,1,0],
-        hat:   [1,1,0,1, 1,1,0,1, 1,1,0,1, 1,1,1,1]
+        hat: [1,1,0,1, 1,1,0,1, 1,1,0,1, 1,1,1,1]
       }
     };
 
     let activePresetKey = 'punk';
     let seqPatterns = {
-      kick:  [...STUDIO_PRESETS.punk.kick],
+      kick: [...STUDIO_PRESETS.punk.kick],
       snare: [...STUDIO_PRESETS.punk.snare],
-      hat:   [...STUDIO_PRESETS.punk.hat]
+      hat: [...STUDIO_PRESETS.punk.hat]
     };
 
     function toggleAmpDrawer(forceState) {
@@ -3750,9 +3761,6 @@
       window.addEventListener('touchend', () => { tagSpraying = false; });
     }
 
-    // =========================================================================
-    // 7. INITIALIZATION ON WINDOW LOAD
-    // =========================================================================
     // =========================================================================
     // 4B. FULL-SCREEN ZOOM & PAN LIGHTBOX CONTROLLER
     // =========================================================================
